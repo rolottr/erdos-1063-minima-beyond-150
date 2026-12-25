@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "mem_limit": "2G",
+  "script": "verify.py",
+  "script_sha256": "6d1835d1a2dbad90035edb92f567b4f0dad068a5f2dc31b59c4b33c99e60c437",
+  "status": "pass",
+  "stdout_bytes": 980,
+  "stdout_sha256": "e0095cb385d6ef13335fab0c6d491a57cc8a9cc5f9d141cdd81180a57df5bb93",
+  "stdout_tail": "VERIFIED Erdos #1063 (OEIS A389360): 15 dual-certified terms (13 brand-new composite minima)\n  Contiguous frontier extended from k=150 to k=164 (plus k=166, 169)\n  [BASE] k=148: n_k = 9861606553101110511627 (e=11)\n  [BASE] k=150: n_k = 635423693674165401600036 (e=36)\n  [NEW] k=152: n_k = 108134541121419703320651 (e=75)\n  [NEW] k=153: n_k = 391064794734103732836752 (e=32)\n  [NEW] k=154: n_k = 6522652645853876376768153 (e=153)\n  [NEW] k=155: n_k = 67165651568224567200150 (e=150)\n  [NEW] k=156: n_k = 12793466329289623819086400 (e=64)\n  [NEW] k=158: n_k = 12236165221367974772250 (e=26)\n  [NEW] k=159: n_k = 42879517288431168217756 (e=139)\n  [NEW] k=160: n_k = 377570079636945597440130 (e=130)\n  [NEW] k=161: n_k = 179252795836058579679880 (e=136)\n  [NEW] k=162: n_k = 2253175112616508152225881 (e=89)\n  [NEW] k=164: n_k = 1309228660134146703396907 (e=43)\n  [NEW] k=166: n_k = 16605647833900702261537875 (e=83)\n  [NEW] k=169: n_k = 141625896235483157452416 (e=163)\nRESULT: PASS\n",
+  "stdout_truncated": false,
+  "timeout_seconds": 10.0,
+  "wall_seconds": 0.528
+}
